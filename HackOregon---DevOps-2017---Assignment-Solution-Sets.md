@@ -1,0 +1,29 @@
+# Solution Sets
+
+* Assignment 1 - S3 Website Hosting
+* Assignment 2 - Travis CI Introduction
+* Assignment 3 - Containerize Django App Setup
+* Assignment 4 - Containerize Django App DRF
+* Assignment 5 - Containerize Django App - TDD
+* Assignment 6 - Containerize Django App - Push to ECR
+* Assignment 7 - Cloudformation on the Console
+* Assignment 8 - Cloudformation CLI
+* Assignment 9 - Ansible and Cloudformation
+* Assignment 10 - Ansible Fun - Part 1
+* Assignment 11 - Ansible Fun - Part 2
+
+# AWS Lecture Notes
+* Simple Storage Service (S3)
+* Elastic Compute Service (EC2)
+* Elastic Block Storage (EBS)
+* Virtual Private Cloud (VPC) 
+* Elastic Load Balancing (ELB) 
+* Identity & Access Management (IAM) 
+* EC2 Container Services (ECS)
+* SQS, SWF, SNS
+* DNS - Route 53
+* AWS Security Part 1
+* AWS Security Part 2
+* AWS Architecture Best Practices
+
+
