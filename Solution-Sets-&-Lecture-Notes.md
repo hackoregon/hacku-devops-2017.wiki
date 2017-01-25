@@ -1,6 +1,6 @@
 # Solution Sets
 
-* (Assignment 1 - S3 Website Hosting) [http://docs.aws.amazon.com/AmazonS3/latest/dev/WebsiteHosting.html]
+* [Assignment 1 - S3 Website Hosting](http://docs.aws.amazon.com/AmazonS3/latest/dev/WebsiteHosting.html)
 * Assignment 2 - Travis CI Introduction
 * Assignment 3 - Containerize Django App Setup
 * Assignment 4 - Containerize Django App DRF
