@@ -53,6 +53,7 @@ Throughout the course reading material will be assigned to give a broader unders
 * Project 1 - DevOps Pipeline for a simple front-end application - Your HackOregon Team's Information Page
 * Project 2 - DevOps Pipeline for a full-stack application - Your HackOregon Team's full stack app
 * Project 3 - Infrastructure Provisioning & Configuration Management
+* Project 99 - Testing content change
 
 ### Meeting 1 - Course Overview & DevOps Level Set
 * Assignment 1 - Host a web page on S3
