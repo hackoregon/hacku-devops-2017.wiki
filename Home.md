@@ -28,6 +28,7 @@ Students will gain direct, hands on experience inside the Hack Oregon DevOps tea
 * [DevOps Handbook](https://www.amazon.com/DevOps-Handbook-World-Class-Reliability-Organizations-ebook/dp/B01M9ASFQ3) - Required
 * [Continuous Delivery] (https://www.amazon.com/Continuous-Delivery-Deployment-Automation-Addison-Wesley/dp/0321601912) - Optional
 * [Phoenix Project] (https://www.amazon.com/Continuous-Delivery-Deployment-Automation-Addison-Wesley/dp/0321601912) - Optional
+* [AWS Solution Architect - Associate Study Guide ] (https://www.amazon.com/dp/1119138558) - Optional
 
 ## Computing and Technical Environment
 ### Laptop
