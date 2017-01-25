@@ -73,8 +73,8 @@
 * Recovering Volumes
 * Encryption Options
 
-
-
+### Tutorials and References
+*  RTFM [AWS EC2 Information Page](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
 
 
 
