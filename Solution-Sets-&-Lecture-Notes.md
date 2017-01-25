@@ -2,7 +2,7 @@
 
 * [Assignment 1 - S3 Website Hosting](http://docs.aws.amazon.com/AmazonS3/latest/dev/WebsiteHosting.html)
 * [Assignment 2 - Travis CI Introduction] (https://github.com/hackoregon/hacku-devops-2017/wiki/Assignment-2---Travis-CI-Introduction)
-* [Assignment 3 - Containerize Django App Setup]()
+* [Assignment 3 - Containerize Django App Setup](https://github.com/hackoregon/hacku-devops-2017/wiki/Assignment-3---Containerize-Django-App-Setup)
 * Assignment 4 - Containerize Django App DRF
 * Assignment 5 - Containerize Django App - TDD
 * Assignment 6 - Containerize Django App - Push to ECR
