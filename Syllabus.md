@@ -5,7 +5,7 @@
 * Meeting Times: Tuesday + Thursday 6-9pm, starting January 10th
 * Duration: 8 weeks
 
-## Instructor Bios and Contact Informaton
+## Instructor Bios and Contact Information
 
 ### Merritt Lawrenson - merrittlawrenson@gmail.com, @merritt (slack), @flamingveggies (git)
 ### Dan Carr - ddcarr@gmail.com, @pdxdiver (slack and git)
@@ -13,7 +13,7 @@ Dan's Linkedin Profile - https://www.linkedin.com/in/ddcarr
 
 Merritt's Linkedin Profile - https://www.linkedin.com/in/merrittlawrenson
 
-## Prerequsites
+## Prerequisites
 * Linux & Bash
 * Scripting and programming experience (Javascript, Python, Ruby, Java)
 * Familiarity with Amazon Web Services
@@ -21,7 +21,7 @@ Merritt's Linkedin Profile - https://www.linkedin.com/in/merrittlawrenson
 
 ## Course Purpose & Goals
 
-TODO - ClEAN UP - Students will gain direct, hands on experience inside the Hack Oregon DevOps team during our active production sprint and participate in the deployment of season projects. 
+Students will gain direct, hands on experience inside the Hack Oregon DevOps team during our active production sprint and participate in the deployment of season projects. 
 
 ### Class Text Material
 
@@ -46,9 +46,10 @@ Hack Oregon operational stack includes AWS, Ansible, Docker and Vagrant. Applica
 
 ## Course Outline
 
-### Readings, Assignments and Projects
+### Readings, Assignments, Lecture Notes and Projects
 Throughout the course reading material will be assigned to give a broader understanding and context of the DevOps domain and expose the student to core technical principles and tools. Three projects will be assigned and used as the basis for successful completion of the course.
 
+* [Assignment Solution Sets & Lecture Notes](https://github.com/hackoregon/hacku-devops-2017/wiki/Solution-Sets-&-Lecture-Notes)
 * Project 1 - DevOps Pipeline for a simple front-end application - Your HackOregon Team's Information Page
 * Project 2 - DevOps Pipeline for a full-stack application - Your HackOregon Team's full stack app
 * Project 3 - Infrastructure Provisioning & Configuration Management
@@ -131,7 +132,7 @@ Throughout the course reading material will be assigned to give a broader unders
 * Last day to turn in projects
 
 ### Project Completion and Turn In Guidelines
-*  Projects will be continuation of assignments with addittional key features
+*  Projects will be continuation of assignments with additional key features
 *  Projects 1 & 3 are individual.  Project 2 is team-based. Meaning, it needs to support your HackOregon teams CI/CD needs
 *  Projects are checked into your Github account, with clear instructions on how to run. Meaning, it has to work on my machine and environments
 
