@@ -26,7 +26,7 @@ git commit -m 'first commit'
 Add the github remote and push your project to github
 
 `
-git remote add origin https://github.com/pdxdiver/test3.git
+git remote add origin https://github.com/{{githubusername}}/fooproject.git
 `
 
 `
