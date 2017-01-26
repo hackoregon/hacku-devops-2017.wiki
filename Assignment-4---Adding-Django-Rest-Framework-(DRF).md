@@ -1,3 +1,15 @@
+## Assignment 4 - DRF Fun
+### Prerequisites
+- Student has Github account
+- Student has Docker installed.
+- Adequate bandwidth. This is not a cafe exercise.
+- Student has completed Assignment 3
+
+### Concepts Introduced
+- Git branching best practices
+- Docker Containers
+- Implement Django Rest Framework API
+
 # Assignment 4
 
 ## Step 0 - Create GitHub Repo and Check in
@@ -39,7 +51,7 @@ Create a new branch for the next Assignment.  **Important Concept**. Main is alw
 
 
 ## Step 1 -  Add DRF to the project settings
-Create the file: `/fooapi/docker_settings.py` with the following contents:
+Create the file: `/fooapi/foo_api_settings.py` with the following contents:
 
 ```python
 from django.conf import settings
@@ -61,7 +73,7 @@ DATABASES = {
 ## just add here (or use app.py)
 settings.INSTALLED_APPS.extend([
 	'rest_framework',
-        'fooapi',
+  'user',
 ])
 
 ## Rest framework settings
@@ -80,21 +92,22 @@ REST_FRAMEWORK = {
 STATIC_ROOT = '/code/static/'
 
 ```
-Make sure that Django uses our `docker_settings`. Add the following at the end of the`fooapi/settings.py` file:
+Make sure that Django uses our `foo_api_settings`. Add the following at the end of the`fooapi/settings.py` file:
 
 ```python
-  from todoapi.docker_settings import *
+from fooapi.foo_api_settings import *
 ```
+
 
 ## Step 3 - Add the API views
 
 Let's start an app for our API:
 
 ```
-docker-compose run web python manage.py startapp api
+docker-compose run web python manage.py startapp user
 ```
 
-We will expose Django's `User` object in our API, so add the following to your `model.py` file:
+We will expose Django's `User` object in our API, so add the following to your `users/views.py` file:
 
 ```python
 from django.contrib.auth.models import User
@@ -116,7 +129,7 @@ router = routers.DefaultRouter()
 router.register(r'users', UserViewSet)
 ```
 
-### Step 4 - Add our API to urls
+## Step 4 - Add our API to urls
 
 Add our API to `fooapi/urls.py` so that we can access the API:
 
@@ -148,8 +161,12 @@ urlpatterns = [
 if settings.DEBUG == True:
   urlpatterns = urlpatterns + static(settings.STATIC_URL, document_root=settings.STATIC_ROOT)
 ```
+## Step 6 - Run the migrations to for user
+We need to run the migrations for our new user view
 
-### Step 5 - View the API
+`docker-compose run web python manage.py migrate auth`
+
+## Step 6 - View the API
 
 Start up the server to see the DRF browsable API:
 
@@ -157,10 +174,18 @@ Start up the server to see the DRF browsable API:
 docker-compose up
 ```
 
-If you're using the docker toolkit, you will need to find the server's IP:
+Check to see that your Django DRF user API is up:
+* **Docker Native:** [http://localhost:8000](http://localhost:8000)
+* **Docker Toolbox:** run `docker-machine ip` to get the ip of your docker/vm instance and then [http://{{replace with ip from docker-machine ip command }}:8000](http://{{replace with ip from docker-machine ip command}}:8000)
 
-```
-docker-machine ip default
-> 1.2.3.4
-```
-Open in the browser: `1.2.3.4:8000`
+## Step 7 - Commit and Merge
+
+If everything is working ok, then it's time to commit to our Assign4 development branch.
+
+`git add .`
+
+`git commit -m 'Assignment 4 Complete'`
+
+`git push origin assign4'
+
+**Important Note:** This is the point where automation will take over in a future assignment. Stay tuned.

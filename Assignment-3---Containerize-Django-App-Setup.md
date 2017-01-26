@@ -1,4 +1,4 @@
-## Assignment 3 - Dockerize Django- Part 1
+## Assignment 3 - Dockerize Django
 ### Prerequisites
 - Student has Github account
 - Student has Docker installed
