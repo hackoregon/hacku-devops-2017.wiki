@@ -1,14 +1,32 @@
 # Assignment 4
 
-Step 1 -  Add DRF to the project
-Create 
+## Step 0 - Create GitHub Repo and Check in
+Create a git repo on github replacing **{{githubuser}}** **{{reponame}}** with your repo name using the github API:
 
-```bash /fooapi/docker_settings.py`
+`curl -u '{{githubuser}}' https://api.github.com/user/repos -d '{"name":"{{reponame}}","description":"Django Docker Exercises"}"
+`
+When prompted, enter your github password.
+Initialize the repository on your local machine:
 
+`bash
+git init
+`
+Add project files to git and make your first commit:
+
+`bash
+git add .
+git commit -m 'first commit'
+`
+Add the github remote and push your project to github
+
+`bash
+git remote add origin https://github.com/pdxdiver/test3.git
+git push origin master
+`
+## Step 1 -  Add DRF to the project settings
+Create the file: `/fooapi/docker_settings.py` with the following contents:
 
 ```python
-
-
 from django.conf import settings
 import os 
 
@@ -28,6 +46,7 @@ DATABASES = {
 ## just add here (or use app.py)
 settings.INSTALLED_APPS.extend([
 	'rest_framework',
+        'fooapi',
 ])
 
 ## Rest framework settings
@@ -46,21 +65,13 @@ REST_FRAMEWORK = {
 STATIC_ROOT = '/code/static/'
 
 ```
+Make sure that Django uses our `docker_settings`. Add the following at the end of the`fooapi/settings.py` file:
 
-I've annotated the code with comments explaining the various bits. 
-
-We now need to make sure that Django uses our `docker_settings`. To the bottom of `todoapi/settings.py` add the following: 
-
-```
-if os.environ.get('WITH_DOCKER', False) == 'True': 
+```python
   from todoapi.docker_settings import *
 ```
 
-**Notes:**
-
-* Will only include out `docker_settings` _if_ the environment variable `WITH_DOCKER` is set. We set this in our `Docerfile` with the line: `ENV WITH_DOCKER True`
-
-### Add our first API views
+## Step 3 - Add the API views
 
 Let's start an app for our API: 
 
@@ -68,11 +79,7 @@ Let's start an app for our API:
 docker-compose run web python manage.py startapp api
 ```
 
-**Notes:**
-
-* because we believe in microservices, our app should be fairly small. If it gets bigger, consider moving it out into multiple apps or even projects. Thus the fairly generic name `api` is OK. The projectname bears the specifics of the API. 
-
-To get started, we'll simply expose Django's `User` object in our API:
+We will expose Django's `User` object in our API, so add the following to your `model.py` file:
 
 ```python 
 from django.contrib.auth.models import User
@@ -94,13 +101,9 @@ router = routers.DefaultRouter()
 router.register(r'users', UserViewSet)
 ```
 
-* The basic parts are annoted with comments in the code above
+### Step 4 - Add our API to urls
 
-### Add our API to urls
-
-Finally, we need to add our api to `urls.py` so that we can access the API from thw web:
-
-`todoapp/urls.py`: 
+Add our API to `fooapi/urls.py` so that we can access the API:
 
 ```python
 
@@ -129,22 +132,20 @@ urlpatterns = [
 ## Setting up static files for development:
 if settings.DEBUG == True:
   urlpatterns = urlpatterns + static(settings.STATIC_URL, document_root=settings.STATIC_ROOT)
-
 ```
 
-## View our App
+### Step 5 - View the API
 
-You can not fire up the server and you should see the DRF browsable API:
+Start up the server to see the DRF browsable API:
 
 ```
 docker-compose up
 ```
 
-Find the server's IP:
+If you're using the docker toolkit, you will need to find the server's IP:
 
 ```
-$ docker-machine ip default
+docker-machine ip default
 > 1.2.3.4
 ```
-
 Open in the browser: `1.2.3.4:8000`
