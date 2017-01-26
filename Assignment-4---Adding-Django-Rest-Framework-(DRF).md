@@ -33,12 +33,17 @@ git remote add origin https://github.com/{{githubusername}}/fooproject.git
 git push origin master
 `
 
+Create a new branch for the next Assignment.  **Important Concept**. Main is always deployable.
+
+`git checkout -b assign4`
+
+
 ## Step 1 -  Add DRF to the project settings
 Create the file: `/fooapi/docker_settings.py` with the following contents:
 
 ```python
 from django.conf import settings
-import os 
+import os
 
 ## connect to the linked docker postgres db
 DATABASES = {
@@ -51,8 +56,8 @@ DATABASES = {
     }
 }
 
-## we extend INSTALLED_APPS here. 
-## Any apps you want to install you can 
+## we extend INSTALLED_APPS here.
+## Any apps you want to install you can
 ## just add here (or use app.py)
 settings.INSTALLED_APPS.extend([
 	'rest_framework',
@@ -70,7 +75,7 @@ REST_FRAMEWORK = {
 
 ## We set the static root to the mapped volume /code
 ## When you run docker-compose run web python manage.py collectstatic
-## You will notice that it creates a `static` directory in the 
+## You will notice that it creates a `static` directory in the
 ## root folder of the project
 STATIC_ROOT = '/code/static/'
 
@@ -83,7 +88,7 @@ Make sure that Django uses our `docker_settings`. Add the following at the end o
 
 ## Step 3 - Add the API views
 
-Let's start an app for our API: 
+Let's start an app for our API:
 
 ```
 docker-compose run web python manage.py startapp api
@@ -91,7 +96,7 @@ docker-compose run web python manage.py startapp api
 
 We will expose Django's `User` object in our API, so add the following to your `model.py` file:
 
-```python 
+```python
 from django.contrib.auth.models import User
 from rest_framework import routers, serializers, viewsets
 
@@ -123,7 +128,7 @@ from django.contrib import admin
 
 # here we import the router from our views.py
 # the router handles all url mapping for our app
-from api.views import router 
+from api.views import router
 
 from django.conf import settings
 from django.conf.urls.static import static
@@ -133,11 +138,11 @@ urlpatterns = [
 
     # This includes all our registered ViewSets
     url(r'^', include(router.urls)),
-    
+
     # This provides the ability to login to the app
     url(r'^api-auth/', include('rest_framework.urls', namespace='rest_framework'))
 
-] 
+]
 
 ## Setting up static files for development:
 if settings.DEBUG == True:
