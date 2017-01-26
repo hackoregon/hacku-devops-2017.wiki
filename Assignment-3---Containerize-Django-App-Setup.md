@@ -39,7 +39,7 @@ db:
   image: postgres
 web:
   build: .
-  command: gunicorn fooProject.wsgi:application -b :8000
+  command: gunicorn fooapi.wsgi:application -b :8000
   volumes:
     - .:/code
   ports:
