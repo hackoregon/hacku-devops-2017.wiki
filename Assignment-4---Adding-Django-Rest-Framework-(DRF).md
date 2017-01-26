@@ -1,9 +1,9 @@
 # Assignment 4
 
 ## Step 0 - Create GitHub Repo and Check in
-Create a git repo on github replacing **{{githubuser}}** **{{reponame}}** with your repo name using the github API:
+Create a git repo on github replacing **{{githubuser}}** with your github user name using the github API:
 
-`curl -u {{github user name}} https://api.github.com/user/repos -d '{ "name": "fooproject" }'`
+`curl -u {{githubuser}} https://api.github.com/user/repos -d '{ "name": "fooproject" }'`
 
 When prompted, enter your github password.
 
