@@ -10,8 +10,6 @@
 - Docker Containers
 - Implement Django Rest Framework API
 
-# Assignment 4
-
 ## Step 0 - Create GitHub Repo and Check in
 Create a git repo on github replacing **{{githubuser}}** with your github user name using the github API:
 
