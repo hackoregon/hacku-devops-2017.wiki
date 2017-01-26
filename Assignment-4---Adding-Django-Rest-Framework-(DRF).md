@@ -17,6 +17,9 @@ Add project files to git and make your first commit:
 
 `
 git add .
+`
+
+`
 git commit -m 'first commit'
 `
 
