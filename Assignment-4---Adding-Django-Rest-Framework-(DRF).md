@@ -5,24 +5,32 @@ Create a git repo on github replacing **{{githubuser}}** **{{reponame}}** with y
 
 `curl -u '{{githubuser}}' https://api.github.com/user/repos -d '{"name":"{{reponame}}","description":"Django Docker Exercises"}"
 `
+
 When prompted, enter your github password.
+
 Initialize the repository on your local machine:
 
-`bash
+`
 git init
 `
+
 Add project files to git and make your first commit:
 
-`bash
+`
 git add .
 git commit -m 'first commit'
 `
+
 Add the github remote and push your project to github
 
-`bash
+`
 git remote add origin https://github.com/pdxdiver/test3.git
+`
+
+`
 git push origin master
 `
+
 ## Step 1 -  Add DRF to the project settings
 Create the file: `/fooapi/docker_settings.py` with the following contents:
 
