@@ -104,7 +104,7 @@ from fooapi.foo_api_settings import *
 
 ## Step 3 - Add the API views
 
-We will expose Django's `User` object in our API, so add the following to your `users/views.py` file:
+We will expose Django's `User` object in our API, so add the following to your `user/views.py` file:
 
 ```python
 from django.contrib.auth.models import User
