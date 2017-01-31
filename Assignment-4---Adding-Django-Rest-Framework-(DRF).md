@@ -10,8 +10,6 @@
 - Docker Containers
 - Implement Django Rest Framework API
 
-# Assignment 4
-
 ## Step 0 - Create GitHub Repo and Check in
 Create a git repo on github replacing **{{githubuser}}** with your github user name using the github API:
 
@@ -49,8 +47,13 @@ Create a new branch for the next Assignment.  **Important Concept**. Main is alw
 
 `git checkout -b assign4`
 
+## Step 1 - Create the user app
 
-## Step 1 -  Add DRF to the project settings
+```
+docker-compose run web python manage.py startapp user
+```
+
+## Step 2 -  Add DRF to the project settings
 Create the file: `/fooapi/foo_api_settings.py` with the following contents:
 
 ```python
@@ -101,13 +104,7 @@ from fooapi.foo_api_settings import *
 
 ## Step 3 - Add the API views
 
-Let's start an app for our API:
-
-```
-docker-compose run web python manage.py startapp user
-```
-
-We will expose Django's `User` object in our API, so add the following to your `users/views.py` file:
+We will expose Django's `User` object in our API, so add the following to your `user/views.py` file:
 
 ```python
 from django.contrib.auth.models import User
