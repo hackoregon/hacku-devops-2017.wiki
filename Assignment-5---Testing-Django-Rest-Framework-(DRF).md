@@ -12,12 +12,11 @@
 
 In the previous assignment we set up a basic API using DRF. In this assignment We'll go over how we can use a TDD approach to build our app.
 
-
 ## Step 0 - Pull the latest version of our class repo
 
-`git pull `
+`git pull `**WIP**
 
-## Step 1 - Validate that
+## Step 1 - Validate that we our tests are working
 
 With TDD, as we write code, we use unit tests to verify that it is working as we expect.
 
@@ -75,9 +74,9 @@ class UserAPITestCase(TestCase):
 * `tearDown()` is run _after_ each test. In this case we are making sure that we delete any users which might have been created. This isn't necessarily necessary since Django clears that database between each test anyway. Still. it doesn't hurt ;)
 * This is a blank scaffolding which describes the functionality that we expect from our API. Obviously if we were to run this, all the tests would fail (because we have `assert False is True` in each test.
 
-Watch the output in your terminal.  Y
+Watch the output in your terminal.
 
-## Step 3 - Test that we can return a list of users
+## Step 2 - Test that we can return a list of users
 
 **GET /users/**
 
@@ -94,6 +93,7 @@ Watch the output in your terminal.  Y
         assert num_users == 2, \
             "Expect it to return exactly 2 users. Got: {}" . format(num_users)
 ```
+Watch the output in your terminal.
 
 **Notes:**
 * `self.c` is the Test `Client` which we setup in `setUp()`. This is a Django utility which helps for testing views.
@@ -102,6 +102,9 @@ Watch the output in your terminal.  Y
 * We make sure that it returns a list of users which is exectly 2 in length (because we know there are exactly 2 users in the database)
 * We use Django's `reverse()` to get the url.
 
+
+
+## Step 3 - Test that we can return a list of users
 **GET /users/{pk}/**
 
 ```python
@@ -125,5 +128,5 @@ def test_get_user_returns_correct_fields(self):
 
 ```
 **Notes:**
-
 * Here we check that the correct information is returned.
+Watch the output in your terminal.
