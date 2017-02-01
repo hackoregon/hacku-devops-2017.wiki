@@ -116,7 +116,9 @@ Watch the output in your terminal.
 
 
 ## Step 3 - Test that we can get the right fields
+
 **GET /users/{pk}/**
+
 In `user/tests.py` change `def test_get_user_returns_correct_fields` test function to:
 
 ```python
