@@ -14,7 +14,11 @@ In the previous assignment we set up a basic API using DRF. In this assignment W
 
 ## Step 0 - Pull the latest version of our class repo
 
-`git pull `**WIP**
+`git clone https://github.com/hackoregon/hacku-devops-2017.git`
+
+Go to the assignment directory
+
+`cd hacku-devops-2017/assign5`
 
 ## Step 1 - Validate that we our tests are working
 
@@ -41,6 +45,11 @@ DELETE /user/{pk}
 Setup some tests in `user/tests.py` to verify that this is working:
 
 ```python
+from django.test import TestCase, Client
+from django.contrib.auth.models import User, AnonymousUser
+from django.core.urlresolvers import reverse
+
+# Create your tests here.
 
 class UserAPITestCase(TestCase):
 
@@ -80,6 +89,8 @@ Watch the output in your terminal.
 
 **GET /users/**
 
+ In `user/tests.py` change `def test_can_get_user_list` test function to:
+
 ```python
     def test_can_get_user_list(self):
         """GET /user returns a list of users"""
@@ -106,6 +117,7 @@ Watch the output in your terminal.
 
 ## Step 3 - Test that we can return a list of users
 **GET /users/{pk}/**
+In `user/tests.py` change `def test_get_user_returns_correct_fields` test function to:
 
 ```python
 def test_get_user_returns_correct_fields(self):
