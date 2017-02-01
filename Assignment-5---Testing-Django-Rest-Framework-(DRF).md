@@ -20,7 +20,7 @@ Go to the assignment directory
 
 `cd hacku-devops-2017/assign5`
 
-## Step 1 - Validate that we our tests are working
+## Step 1 - Validate that our tests are working
 
 With TDD, as we write code, we use unit tests to verify that it is working as we expect.
 
