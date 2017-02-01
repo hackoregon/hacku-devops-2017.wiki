@@ -4,7 +4,7 @@
 * [Assignment 2 - Travis CI Introduction] (https://github.com/hackoregon/hacku-devops-2017/wiki/Assignment-2---Travis-CI-Introduction)
 * [Assignment 3 - Containerize Django App Setup](https://github.com/hackoregon/hacku-devops-2017/wiki/Assignment-3---Containerize-Django-App-Setup)
 * [Assignment 4 - Containerize Django App DRF](https://github.com/hackoregon/hacku-devops-2017/wiki/Assignment-4---Adding-Django-Rest-Framework-(DRF))
-* [Assignment 5 - Containerize Django App - TDD](https://github.com/hackoregon/Assignment-5---Testing-Django-Rest-Framework-(DRF))
+* [Assignment 5 - Containerize Django App - TDD](https://github.com/hackoregon/hacku-devops-2017/wiki/Assignment-5---Testing-Django-Rest-Framework-(DRF))
 * Assignment 6 - Containerize Django App - Health Check API
 * Assignment 7 - Containerize Django App - Push to ECR
 * Assignment 8 - Cloudformation on the Console
