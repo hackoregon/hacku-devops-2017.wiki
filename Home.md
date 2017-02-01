@@ -68,7 +68,7 @@ Throughout the course reading material will be assigned to give a broader unders
 * Alignment with HackOregon Teams - MVPs
 
 ### Meeting 4 - AWS & Django Container - Part 2
-* Elastic Block Storage (EBS)
+* TDD Run Down - Trey
 * Assignment 4 - Containerize Django App DRF
 * Alignment with HackOregon Teams - MVPs
 
