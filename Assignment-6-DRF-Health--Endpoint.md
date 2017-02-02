@@ -11,7 +11,7 @@
 - Implement Django Rest Framework API
 - Application Monitoring and Instrumentation
 
-In the previous assignment we set up a basic API using DRF. In this assignment We'll go over how we can use a TDD approach to build our app.
+In the previous assignment we set up some basic tests and explored TDD. In this assignment We'll add an endpoint that can monitor the health of our API and underlying services.
 
 ## Step 0 - Pull the latest version of our class repo
 
