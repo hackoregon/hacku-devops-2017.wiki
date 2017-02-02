@@ -1,4 +1,4 @@
-## Assignment 5 - DRF Fun - Testing
+## Assignment 6 - DRF Fun - Health Check our API
 ### Prerequisites
 - Student has Github account
 - Student has Docker installed.
