@@ -15,8 +15,6 @@ In the previous assignment we set up a basic API using DRF. In this assignment W
 
 ## Step 0 - Pull the latest version of our class repo
 
-`git clone https://github.com/hackoregon/hacku-devops-2017.git`
-
 Go to the assignment directory
 
 `cd hacku-devops-2017/assign6`
