@@ -83,31 +83,38 @@ In `user/views.py` update our HealthViewSet class to do something more interesti
 ```python
 class HealthViewSet(viewsets.ViewSet):
 
-	permission_classes = (AllowAny, )
+    permission_classes = (AllowAny, )
 
-	def list(self, request, format=None):
+    def list(self, request, format=None):
 
-		## make sure we can connect to the database
-		all_statuses = []
-		status = "up"
+        ## make sure we can connect to the database
+        all_statuses = []
+        status = "up"
 
-		db_status = self.__can_connect_to_db()
+        db_status = self.__can_connect_to_db()
 
-		all_statuses.append(db_status)
+        all_statuses.append(db_status)
 
-		if "down" in all_statuses:
-			status = "down"
+        if "down" in all_statuses:
+            status = "down"
 
-		data = {
-			"data": {
-				"explorer" : "/api-explorer",
-			},
-			"status": {
-				"db": db_status,
-				"status": status
-			}
-		}
-		return response.Response(data)
+        data = {
+            "data": {
+                "explorer" : "/api-explorer",
+            },
+            "status": {
+                "db": db_status,
+                "status": status
+            }
+        }
+        return response.Response(data)
+
+    def __can_connect_to_db(self):
+        try:
+            user = User.objects.first()
+            return "up"
+        except Exception:
+            return "down"
 ```
 We query the database. If anything goes wrong, we assume the database is down.
 
