@@ -39,11 +39,11 @@ db:
   image: postgres
 web:
   build: .
-  command: gunicorn fooapi.wsgi:application -b :8000
+  command: gunicorn fooapi.wsgi:application -b :8100
   volumes:
     - .:/code
   ports:
-    - "8000:8000"
+    - "8000:8100"
   links:
     - db
 ```
@@ -51,10 +51,10 @@ web:
 **Notes:**
 
 * We give our web container access to the db container with the `link` command
-* Our app is exposed on port 8000.
+* Our app is exposed on port 8000
 * When we run `docker-compose up`, the `command` with be executed
 * Standard stack. Uses Postgres as the database.
-* We use gunicorn server. This is a production ready server so that we can run the same `docker-compose` in production.
+* We use the gunicorn web server. This is a production ready server so that we can run the same `docker-compose` in production.
 
 Create the requirements in the `requirements.txt` file that describes our dependencies:
 
