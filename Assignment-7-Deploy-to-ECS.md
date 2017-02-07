@@ -1,4 +1,4 @@
-## Assignment 6 - DRF Fun - Health Check our API
+## Assignment 7 - Deploy to ECS
 ### Prerequisites
 - Student has Github account
 - Student has a DockerHub account
