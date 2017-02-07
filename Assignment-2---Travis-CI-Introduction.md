@@ -57,6 +57,7 @@ When prompted enter your AWS Secret key
 ```bash
 $ git add .
 $ git commit . -m "added travis configuration"
+$ git push origin master
 ```
 Browse to your travis home page (https://travis-ci.org/) and watch the build. It will fail.
 
@@ -79,7 +80,7 @@ Edit package.json file in project directory to this:
   "test":"mocha",
 ```
 
-create a stubbed unit test function
+create a stubbed unit test function (yes this test will always pass - i.e. not a recommended pattern for real unit testing):
 
 ```bash
 $ mkdir test
