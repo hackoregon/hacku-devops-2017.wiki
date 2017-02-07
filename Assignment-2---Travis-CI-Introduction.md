@@ -57,6 +57,7 @@ When prompted enter your AWS Secret key
 ```bash
 $ git add .
 $ git commit . -m "added travis configuration"
+$ git push origin master
 ```
 Browse to your travis home page (https://travis-ci.org/) and watch the build. It will fail.
 
