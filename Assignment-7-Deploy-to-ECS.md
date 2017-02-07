@@ -75,7 +75,7 @@ Wait for the script to finish:
 [[images/5.2.png]] 
 
 5. Configure environment variables
-[[images/5.2.png]] 
+[[images/5.3.png]] 
 Create the following environment variables:
 `ECS CLUSTER` replacing with `assign7-hacko`
 
