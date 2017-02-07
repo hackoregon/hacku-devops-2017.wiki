@@ -80,7 +80,7 @@ Edit package.json file in project directory to this:
   "test":"mocha",
 ```
 
-create a stubbed unit test function
+create a stubbed unit test function (yes this test will always pass - i.e. not a recommended pattern for real unit testing):
 
 ```bash
 $ mkdir test
