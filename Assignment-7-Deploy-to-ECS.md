@@ -91,7 +91,7 @@ Create the following environment variables:
 
 **Note** Make sure that your AWS and Docker Hub credentials are not visible
 
-## Step 6 - Deploy
+## Step 7 - Deploy
 
 Edit `ecs-deploy.yml`. replace
 
@@ -114,3 +114,11 @@ git commit -m 'first ecs deploy test'
 git push
 ```
 Watch the travis console.  When it completes swap over to your AWS Console|Compute|ECS Cluster 
+* Click on the `assign7-hacko` cluster
+* Click on the `assign7` service
+* Click on the `assign7:1` task definition
+* Click on the `web` container
+* Click on the `external link` address and you should see your DRF API up and running
+
+## Step 8 Destroy your cluster
+`ecs-cli down --force`
