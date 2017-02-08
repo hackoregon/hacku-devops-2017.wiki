@@ -30,8 +30,11 @@ git fork
 
 * Create secrets environment variables script  `mv secrets.template.sh secrets.sh` - Change to your credentials
 * Create environment variables script `mv env.template.sh env.sh` - change:
+
 `DOCKER_REPO` to your docker repo
-`DOCKER_USERNAME to your docker username
+
+`DOCKER_USERNAME` to your docker username
+
 `AWS_KEY_PAIR` to your AWS Keypair
 
 * From the project root directory run the `secrets.sh` environment config script
