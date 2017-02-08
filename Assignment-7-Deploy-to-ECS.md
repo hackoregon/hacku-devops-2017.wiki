@@ -37,6 +37,11 @@ Save and then run `source ~/.bashrc` to export environment variables to your cur
 
 ## Step 3 - Buid your container and validate that our tests are working
 
+In ./bin/docker-push.sh change 
+
+```docker push pdxdiver/django-web:latest``` to ```docker push `<YOUR DOCKER REPO>/django-web:latest11`
+
+
 Change `docker-compose.yml` file from:
 
 ```yaml
