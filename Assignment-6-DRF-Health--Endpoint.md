@@ -119,7 +119,7 @@ class HealthViewSet(viewsets.ViewSet):
 We query the database. If anything goes wrong, we assume the database is down.
 
 
-In `user/tests.py` change your HealthTesCase class to:
+In `user/tests.py` change your HealthTestCase class to:
 
 ```python
 class HealthTestCase(TestCase):
