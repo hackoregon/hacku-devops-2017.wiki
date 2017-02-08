@@ -37,9 +37,9 @@ git fork
 
 `AWS_KEY_PAIR` to your AWS Keypair
 
-* From the project root directory run the `secrets.sh` environment config script
+* From the project root directory source your secrets config script
 ```
-./bin/config-ecs-cli.sh
+source ./bin/secrets.sh
 ```
 
 * From the project root directory run the ecs-cli config script
