@@ -131,13 +131,13 @@ class HealthTestCase(TestCase):
         url = reverse('health-list')
         response = self.c.get(url)
         assert response.status_code == 200, \
-            "Expect 200 OK. got: {}" . format (response.status_code)
+            "Expect 200 OK. got: {}" . format(response.status_code)
 
         expected_fields = ["db", "status"]
 
         for field in self.status_fields:
             assert response.json().get("status", {}).get(field, None) == "up", \
-                "Expected field {} to exist" . format (field)
+                "Expected field {} to exist" . format(field)
 
     @patch.object(User.objects, 'first')
     def test_determine_db_status(self, mock_query):
@@ -150,11 +150,11 @@ class HealthTestCase(TestCase):
         status = response.json().get("status", {})
         db_status = status.get('db')
         assert db_status == 'down', \
-            'Expect DB to be down. Got: {}' . format (db_status)
+            'Expect DB to be down. Got: {}' . format(db_status)
 
-        status = status.get('status')        
+        status = status.get('status')
         assert status == 'down', \
-            'Expect status to be down. Got: {}' . format (status)
+            'Expect status to be down. Got: {}' . format(status)
 ```
 
 **Notes:**
