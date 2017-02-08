@@ -50,14 +50,9 @@ source ./bin/secrets.sh
 * Verify that the CLI is working properly:
 `ecs-cli --version`
 
-* Get your containers built and running:
-```
-docker-compose up
-```
-
 * Then initiate the tests:
 ```
-docker-compose run web python manage.py test
+./bin/test-proj.sh
 ```
 
 * Verify that the CLI is working properly:
