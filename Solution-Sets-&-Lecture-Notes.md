@@ -6,9 +6,7 @@
 * [Assignment 4 - Containerize Django App DRF](https://github.com/hackoregon/hacku-devops-2017/wiki/Assignment-4---Adding-Django-Rest-Framework-(DRF))
 * [Assignment 5 - Containerize Django App - TDD](https://github.com/hackoregon/Assignment-5---Testing-Django-Rest-Framework-(DRF))
 * [Assignment 6 - Containerize Django App - Health Check API](https://github.com/hackoregon/hacku-devops-2017/wiki/Assignment-6-DRF-Health--Endpoint)
-* Assignment 7 - Put it all together - Push to ECS
-* Assignment 6 - Containerize Django App - Health Check API
-* Assignment 7 - Containerize Django App - Push to ECR
+* [Assignment 7 - Put it all together - Push to ECS](https://github.com/hackoregon/hacku-devops-2017/wiki/Assignment-7-Deploy-to-ECS)
 * Assignment 8 - Cloudformation on the Console
 * Assignment 9 - Cloudformation CLI
 * Assignment 10 - Ansible and Cloudformation
