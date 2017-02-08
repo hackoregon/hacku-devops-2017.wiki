@@ -54,7 +54,7 @@ From the project root directory run the ecs-cli config script
 ```
 ./bin/config-ecs-cli.sh
 ```
-(remembering to substitute your own keypair)
+(remembering to substitute your own keypair that you obtained from or uploaded to EC2: https://us-west-2.console.aws.amazon.com/ec2/v2/home?#KeyPairs)
 
 * Verify that the CLI is working properly:
 `ecs-cli --version`
