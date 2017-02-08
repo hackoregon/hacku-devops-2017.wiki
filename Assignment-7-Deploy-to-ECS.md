@@ -5,7 +5,7 @@
 - Student has an AWS account
 - Student has Docker installed.
 - Adequate bandwidth. This is not a cafe exercise.
-- Student has completed Assignment 5
+- Student has completed Assignment 6
 
 ### Concepts Introduced
 - EC2 Container Service Deployment
