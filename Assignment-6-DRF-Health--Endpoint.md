@@ -64,10 +64,15 @@ class HealthViewSet(viewsets.ViewSet):
 		data = { "status": "up" }
 		return response.Response(data)
 
-...
+```
+and add this line to the end of the list of the routes:
+
+```python
 router.register(r'health', HealthViewSet, base_name='health')
 
 ```
+
+
 **Notes:**
 
 * We're using a simple `ViewSet` here. This is the simplest of the available ViewSet classes. We'll simply override the `list()` method (`GET /<base-name>/`).
