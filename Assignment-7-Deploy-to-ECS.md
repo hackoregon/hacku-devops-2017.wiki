@@ -73,17 +73,11 @@ Wait for the script to finish:
 ## Step 5 - Configure  Travis
 
 1. Go to `https://travis.ci.org`
-
 2. Hook up your repo to Travis
-
 3. Click on + next to "My Repositories"
-[[images/5.1.png]] 
-
 4. Click on the "gear" icon next to your repository
-[[images/5.2.png]] 
-
 5. Configure environment variables
-[[images/5.3.png]] 
+
 Create the following environment variables:
 `ECS CLUSTER` replacing with `assign7-hacko`
 
