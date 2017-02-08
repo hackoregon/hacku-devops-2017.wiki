@@ -37,6 +37,12 @@ Save and then run `source ~/.bashrc` to export environment variables to your cur
 
 ## Step 3 - Validate that our tests are working
 
+Get your containers built and running:
+```
+docker-compose up
+```
+
+Then initiate the tests:
 ```
 docker-compose run web python manage.py test
 ```
@@ -48,6 +54,7 @@ From the project root directory run the ecs-cli config script
 ```
 ./bin/config-ecs-cli.sh
 ```
+(remembering to substitute your own keypair)
 
 * Verify that the CLI is working properly:
 `ecs-cli --version`
