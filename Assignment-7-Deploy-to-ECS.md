@@ -11,6 +11,9 @@
 - EC2 Container Service Deployment
 
 ## Step 0 - Fork my repo
+
+* Delete current repo if you have it already 
+
 ```
 git clone https://github.com/pdxdiver/ecs-push.git
 cd ecs-push
@@ -23,65 +26,43 @@ git fork
 * Create a repository called `django-web`
 * Remember your repository name, username and password
 
-## Step 2 - Setup your access keys
+## Step 3 - Setup your environment files
 
-* On 'nix OSes edit  `~/.bashrc`
-Add or edit the following lines to the file replacing with your AWS credentials"
+* Create secrets environment variables script  `mv secrets.template.sh secrets.sh` - Change to your credentials
+* Create environment variables script `mv env.template.sh env.sh` - change:
+`DOCKER_REPO` to your docker repo
+`DOCKER_USERNAME to your docker username
+`AWS_KEY_PAIR` to your AWS Keypair
 
-```
-export AWS_ACCESS_KEY=<REPLACE WITH YOURS>
-export AWS_SECRET_KEY=<REPLACE WITH YOURS>
-```
-
-Save and then run `source ~/.bashrc` to export environment variables to your current shell environment.
-
-## Step 3 - Buid your container and validate that our tests are working
-
-In ./bin/docker-push.sh change 
-
-```docker push pdxdiver/django-web:latest``` to ```docker push `<YOUR DOCKER REPO>/django-web:latest11`
-
-
-Change `docker-compose.yml` file from:
-
-```yaml
-web:
-    build: .
-    image: pdxdiver/django-web
-```
-to 
-
-```yaml
-web:
-    build: .
-    image: <YOUR_REPO_NAME>/django-web
-```
-
-Get your containers built and running:
-```
-docker-compose up
-```
-
-Then initiate the tests:
-```
-docker-compose run web python manage.py test
-```
-
-## Step 4 - Install the ECS Client
-
-From the project root directory run the ecs-cli config script
-
+* From the project root directory run the `secrets.sh` environment config script
 ```
 ./bin/config-ecs-cli.sh
 ```
-(remembering to substitute your own keypair that you obtained from or uploaded to EC2: https://us-west-2.console.aws.amazon.com/ec2/v2/home?#KeyPairs)
+
+* From the project root directory run the ecs-cli config script
+```
+./bin/config-ecs-cli.sh
+```
 
 * Verify that the CLI is working properly:
 `ecs-cli --version`
 
-## Step 5 - Stand up your ECS Cluster
+* Get your containers built and running:
+```
+docker-compose up
+```
 
-From the project root directory run the ecs-cli config script
+* Then initiate the tests:
+```
+docker-compose run web python manage.py test
+```
+
+* Verify that the CLI is working properly:
+`ecs-cli --version`
+
+## Step 4 - Stand up your ECS Cluster
+
+* From the project root directory run the ecs-cli config script
 `./bin/standup-ecs-cluster.sh`
 
 Wait for the script to finish:
@@ -89,7 +70,7 @@ Wait for the script to finish:
 * Go to the AWS Console|Compute|EC2 Container Instances and inspect your ECS Cluster
 * Go to the AWS Console|Management Tools|Cloudformation and check to see that your stack `assign-7-hacko  ` has been created with a status of `CREATE_COMPLETE`
 
-## Step 6 - Configure  Travis
+## Step 5 - Configure  Travis
 
 1. Go to `https://travis.ci.org`
 
@@ -110,8 +91,6 @@ Create the following environment variables:
 
 `DOCKER_PASSWORD` with your docker hub password
 
-`AWS_REGION` with `us-west-2`
-
 `AWS_ACCESS_KEY_ID` with your aws access key id
 
 `AWS_SECRET_ACCESS_KEY` with your aws secret access key
@@ -120,24 +99,11 @@ Create the following environment variables:
 
 ## Step 7 - Deploy
 
-Edit `ecs-deploy.yml`. replace
-
-```
-web:
-  image: pdxdiver/django-web
-```
-with
-
-```
-  web:
-    image: <YOUR DOCKER HUB REPO NAME>/django-web
-```
-
 Check your code in:
 
 ```
 git add .
-git commit -m 'first ecs deploy test'
+git commit -m 'some random ecs deploy test'
 git push
 ```
 Watch the travis console.  When it completes swap over to your AWS Console|Compute|ECS Cluster 
