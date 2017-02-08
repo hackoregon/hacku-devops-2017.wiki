@@ -35,7 +35,22 @@ export AWS_SECRET_KEY=<REPLACE WITH YOURS>
 
 Save and then run `source ~/.bashrc` to export environment variables to your current shell environment.
 
-## Step 3 - Validate that our tests are working
+## Step 3 - Buid your container and validate that our tests are working
+
+Change `docker-compose.yml` file from:
+
+```yaml
+web:
+    build: .
+    image: pdxdiver/django-web
+```
+to 
+
+```yaml
+web:
+    build: .
+    image: <YOUR_REPO_NAME>/django-web
+```
 
 Get your containers built and running:
 ```
