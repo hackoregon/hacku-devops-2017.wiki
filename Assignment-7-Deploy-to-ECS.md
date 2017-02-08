@@ -26,7 +26,7 @@ git fork
 * Create a repository called `django-web`
 * Remember your repository name, username and password
 
-## Step 3 - Setup your environment files
+## Step 2 - Setup your environment files
 
 * Create secrets environment variables script  `mv secrets.template.sh secrets.sh` - Change to your credentials
 * Create environment variables script `mv env.template.sh env.sh` - change:
@@ -58,7 +58,7 @@ source ./bin/secrets.sh
 * Verify that the CLI is working properly:
 `ecs-cli --version`
 
-## Step 4 - Stand up your ECS Cluster
+## Step 3 - Stand up your ECS Cluster
 
 * From the project root directory run the ecs-cli config script
 `./bin/standup-ecs-cluster.sh`
@@ -68,7 +68,7 @@ Wait for the script to finish:
 * Go to the AWS Console|Compute|EC2 Container Instances and inspect your ECS Cluster
 * Go to the AWS Console|Management Tools|Cloudformation and check to see that your stack `assign-7-hacko  ` has been created with a status of `CREATE_COMPLETE`
 
-## Step 5 - Configure  Travis
+## Step 4 - Configure  Travis
 
 1. Go to `https://travis.ci.org`
 2. Hook up your repo to Travis
@@ -89,7 +89,7 @@ Create the following environment variables:
 
 **Note** Make sure that your AWS and Docker Hub credentials are not visible
 
-## Step 7 - Deploy
+## Step 5 - Deploy
 
 Check your code in:
 
