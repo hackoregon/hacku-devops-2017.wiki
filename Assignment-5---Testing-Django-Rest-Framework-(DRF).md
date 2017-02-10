@@ -10,7 +10,9 @@
 - Docker Containers
 - Implement Django Rest Framework API
 
-In the previous assignment we set up a basic API using DRF. In this assignment We'll go over how we can use a TDD approach to build our app.
+In the previous assignment we set up a basic API using DRF. 
+
+In this assignment we'll go over how we can use a TDD approach to build our app.
 
 ## Step 0 - Pull the latest version of our class repo
 
