@@ -83,6 +83,7 @@ Wait for the script to finish:
 5. Configure environment variables
 
 Create the following environment variables:
+
 `ECS CLUSTER` replacing with `assign7-hacko`
 
 `DOCKER_USERNAME` with your docker hub user name
