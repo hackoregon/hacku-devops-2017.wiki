@@ -118,6 +118,7 @@ Commit your changes from the command line
 ```bash
 $ git add .
 $ git commit . -m "added first test"
+$ git push origin master
 ```
 
 Switch to travis page and watch build. It should pass.
