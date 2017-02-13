@@ -94,7 +94,7 @@ Create the following environment variables:
 
 `AWS_SECRET_ACCESS_KEY` with your aws secret access key
 
-**Note** Make sure that your AWS and Docker Hub credentials are not visible
+**NOTE:** Make sure that your AWS and Docker Hub credentials are not visible.
 
 ## Step 5 - Deploy
 
