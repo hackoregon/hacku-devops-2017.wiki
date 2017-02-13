@@ -65,8 +65,8 @@ source ./bin/secrets.sh
 
 Wait for the script to finish:
 
-* Go to the AWS Console|Compute|EC2 Container Instances and inspect your ECS Cluster
-* Go to the AWS Console|Management Tools|Cloudformation and check to see that your stack `assign-7-hacko  ` has been created with a status of `CREATE_COMPLETE`
+* Go to the AWS Console|Compute|EC2 Container Service and inspect your ECS Cluster
+* Go to the AWS Console|Management Tools|Cloudformation and check to see that your stack `assign-7-hacko ` has been created with a status of `CREATE_COMPLETE`
 
 ## Step 4 - Configure  Travis
 
