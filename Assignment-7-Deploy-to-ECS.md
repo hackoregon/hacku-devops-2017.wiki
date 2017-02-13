@@ -76,7 +76,7 @@ Wait for the script to finish:
 
 ## Step 4 - Configure  Travis
 
-1. Go to `https://travis.ci.org`
+1. Go to https://travis-ci.org
 2. Hook up your repo to Travis
 3. Click on + next to "My Repositories"
 4. Click on the "gear" icon next to your repository
