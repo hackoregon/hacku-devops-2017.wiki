@@ -10,14 +10,20 @@
 ### Concepts Introduced
 - EC2 Container Service Deployment
 
-## Step 0 - Fork my repo
+## Step 0 - Fork the repo
 
 * Delete current repo if you have it already 
+* Go to this repo and Fork it
 
 ```
-git clone https://github.com/pdxdiver/ecs-push.git
+https://github.com/pdxdiver/ecs-push
+```
+
+* Copy the link to your forked copy of the repo and clone it
+
+```
+git clone https://github.com/[YOUR_USERNAME]/ecs-push.git
 cd ecs-push
-git fork
 ```
 
 ## Step 1 - Create Docker Hub account
