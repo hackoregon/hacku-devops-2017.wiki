@@ -33,7 +33,7 @@ $ travis login --auto
 1. [Do Steps 1-3 in AWS tutorial to setup bucket policy](http://docs.aws.amazon.com/gettingstarted/latest/swh/setting-up.html)
 2. [Follow the instructions to create your AWS CLI credentials](http://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-set-up.html)
 
-### Step 5 - Configure Travis build config file replacing with your AWS key id
+### <a name="travisfile"></a>Step 5 - Configure Travis build config file replacing with your AWS key id
 Create .travis.yml file and save to project directory
 ```yaml
 language: node_js
