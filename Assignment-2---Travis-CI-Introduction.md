@@ -42,18 +42,21 @@ node_js:
 install: npm install
 deploy:
   provider: s3
-  access_key_id: <access_key_id>
-  bucket: <bucket_name>
+  access_key_id: "${AWS_ACCESS_KEY}"
+  bucket: "${AWS_SECRET_KEY}"
   region: us-west-2
 ```
-We need to encrypt the our secret access key. Do not store your AWS credentials in your repository. From the command line:
 
-```bash
-$ travis encrypt --add deploy.secret_access_key 
+### Step 6 - Add Environment Variables to travis
+
+In the travis-ci.org config for your repo, add the following environment variables with your AWS credentials making sure that your keys are not exposed:
+
 ```
-When prompted enter your AWS Secret key
+AWS_ACCESS_KEY
+AWS_SECRET_KEY
+```
 
-### Step 5 - Push changes & check build
+### Step 7 - Push changes & check build
 ```bash
 $ git add .
 $ git commit . -m "added travis configuration"
@@ -61,7 +64,7 @@ $ git push origin master
 ```
 Browse to your travis home page (https://travis-ci.org/) and watch the build. It will fail.
 
-### Step 6 - Install Mocha & Setup Tests
+### Step 8 - Install Mocha & Setup Tests
 
 Add the following line to your .travis.yml file before the **install:** line to install the mocha framework
 
