@@ -19,7 +19,7 @@
 https://github.com/pdxdiver/ecs-push
 ```
 
-* Copy the link to your forked copy of the repo and clone it
+* Copy the link of your forked copy of the repo and clone it
 
 ```
 git clone https://github.com/[YOUR_USERNAME]/ecs-push.git
