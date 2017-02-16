@@ -61,9 +61,6 @@ source ./bin/secrets.sh
 ./bin/test-proj.sh
 ```
 
-* Verify that the CLI is working properly:
-`ecs-cli --version`
-
 ## Step 3 - Stand up your ECS Cluster
 
 * From the project root directory run the ecs-cli config script
