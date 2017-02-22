@@ -80,7 +80,7 @@ In ``` [master.yaml] ``` change the following lines denoted with `##` marks:
 ### Step 6 - Teardown Your Infrastructure 
 
 * Go to the Cloudformation Console
-* Find and your master stack name.  **Hint:** it's the one that does not have a infrastructure suffix attached.
+* Find and your master stack name.  **Hint:** it's the one that does not have an infrastructure suffix attached.
 * Select the check box
 * Click the `Action` button and select `Delete Stack`
 
