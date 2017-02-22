@@ -24,7 +24,7 @@ Go to:
 
 In ``` [master.yaml] ``` change the following lines denoted with `##` marks:
 
-```
+```yaml
   HomelessRDS:
         Type: AWS::CloudFormation::Stack
         Properties:
