@@ -28,7 +28,7 @@ In ``` [master.yaml] ``` change the following lines denoted with `##` marks:
   HomelessRDS:
         Type: AWS::CloudFormation::Stack
         Properties:
-            TemplateURL: https://s3-us-west-2.amazonaws.com/infrastructure/cfn-templates-hacko-infra/rds.yaml
+            TemplateURL: https://s3-us-west-2.amazonaws.com/cfn-templates-hacko-infra/infrastructure/rds.yaml
             Parameters:
                 EnvironmentName: !Ref AWS::StackName
                 VPC: !GetAtt VPC.Outputs.VPC
