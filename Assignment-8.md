@@ -13,8 +13,14 @@
 
 * https://github.com/pdxdiver/ecs-refarch-cloudformation
 
+### Step 1 - Determine the monthly cost of our infrastructure
 
-### Step 1 - Modify Master Cloudformation template
+Go to:
+* https://calculator.s3.amazonaws.com/index.html
+* Look at the diagram in and estimate the monthly cost of running our infrastructure assuming t1.micro ec2 instances and t1.db.micro RDS instance in a Multi-AZ deployment
+* What are the key cost drivers?  How could we decrease costs?  What are the tradeoffs?
+
+### Step 2 - Modify Master Cloudformation template
 
 In ``` [master.yaml] ``` change the following lines denoted with `##` marks:
 
@@ -38,7 +44,7 @@ In ``` [master.yaml] ``` change the following lines denoted with `##` marks:
 ```
 * Save the file
 
-### Step 2 - Launch your master stack
+### Step 3 - Launch your master stack
 
 * Go to the Cloudformation console on AWS
 * Click on `Create Stack` button
@@ -51,13 +57,13 @@ In ``` [master.yaml] ``` change the following lines denoted with `##` marks:
 * Watch your stack startup
 **Note:** This fails on purpose.  
 
-### Step 3 - Troubleshooting
+### Step 4 - Troubleshooting
 
 * Click on the line with **Rollback In Progress** Status
 * Look for the error message.  Why do you think it failed?  **Tip** Look in the `rds.yaml` file
 * Fix the error, delete the stack and run through Step 2 again
  
-### Step 4 - Watch your infrastructure spin up.
+### Step 5 - Watch your infrastructure spin up.
 
 * Make sure everything completes
 * Explore your AWS console now:
@@ -71,7 +77,7 @@ In ``` [master.yaml] ``` change the following lines denoted with `##` marks:
 
 **Next Step is important in order to avoid excess AWS charges**
 
-### Step 4 - Teardown Your Infrastructure 
+### Step 6 - Teardown Your Infrastructure 
 
 * Go to the Cloudformation Console
 * Find and your master stack name.  ** Hint ** it's the one that does not have a infrastructure suffix attached.
