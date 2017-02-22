@@ -73,7 +73,7 @@ In the ``` master.yaml ``` change the following lines denoted with `##` marks:
  - Application Load Balancers
  - Relational Database Services (RDS)
  - EC2 Container Services
-* In EC2 Container Services look for Website service ALB link
+* In the Output section of your master stack, look for the service endpoints
 
 **Next Step is important in order to avoid excess AWS charges**
 
