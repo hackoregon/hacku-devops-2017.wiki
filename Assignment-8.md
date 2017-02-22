@@ -22,7 +22,7 @@ Go to:
 
 ### Step 2 - Modify Master Cloudformation template
 
-In ``` [master.yaml] ``` change the following lines denoted with `##` marks:
+In the ``` master.yaml ``` change the following lines denoted with `##` marks:
 
 ```yaml
   HomelessRDS:
