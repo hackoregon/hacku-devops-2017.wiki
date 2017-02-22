@@ -61,7 +61,7 @@ In the ``` master.yaml ``` change the following lines denoted with `##` marks:
 
 * Click on the line with **Rollback In Progress** Status
 * Look for the error message.  Why do you think it failed?  **Tip** Look in the `rds.yaml` file
-* Fix the error, delete the stack and run through Step 2 again
+* Fix the error and delete the stack and run through Step 2 again
  
 ### Step 5 - Watch your infrastructure spin up.
 
