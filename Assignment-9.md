@@ -22,7 +22,7 @@
  
 ### Step 1 - Fork the repo
 
-* https://github.com/pdxdiver/assign9
+* https://github.com/pdxdiver/assignment9
 
 ### Step 2 - Setup your local environment variables
 
