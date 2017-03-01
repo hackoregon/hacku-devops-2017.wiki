@@ -22,7 +22,7 @@
  
 ### Step 1 - Fork the repo
 
-* https://github.com/pdxdiver/ecs-refarch-cloudformation
+* https://github.com/pdxdiver/assign9
 
 ### Step 2 - Setup your local environment variables
 
