@@ -16,7 +16,7 @@
 - Elastic Container Service
 - Auto Scaling Groups
 
-## Step 0 Bootstrap your ECS environment
+## Step 0 - Bootstrap your ECS environment
 
 * Pull the [repo](https://github.com/pdxdiver/ecs-refarch-cloudformation) in assignment 8 and follow the steps in [Assignment 8](https://github.com/hackoregon/hacku-devops-2017/wiki/Assignment-8)
  
@@ -36,33 +36,33 @@ In `env.sh` make sure the environment variables match your service scenario.
 
 * Ensure you've got the  `project_config.py` file
 
-### Step 4 Select the correct docker-compose template
+### Step 4 - Select the correct docker-compose template
 
 * **localdb-docker-compose.yml** if you have a local db to test with
 * **remotedb-docker-compose.yml** if you have will be testing with a remote db
 
-### Step 5 Build your docker project
+### Step 5 - Build your docker project
 
 * Inspect `build-proj.sh` - understand what it does
 * Execute `build-proj.sh
  
-### Step 6 Start your docker project
+### Step 6 - Start your docker project
 
 * Inspect `start-proj.sh` - understand what it does
 * Execute `start-proj.sh`
 * Ensure  your swagger interfaces defintions comes up [http://localhost:8000/homeless](http://localhost:8000/homeless)
 
-### Step 7 Test your docker project
+### Step 7 - Test your docker project
 
 * Inspect `test-proj.sh` - understand what it does
 * Execute `test-proj.sh`
 
-### Step 8 Test your docker project
+### Step 8 - Test your docker project
 
 * Inspect `.travis.yml` - understand what it and the reference shell scripts actually do
 * Execute `test-proj.sh`
 
-### Step 10 Hook up your repo and configure [travis-ci.org](travis-ci.org]
+### Step 9 - Hook up your repo and configure [travis-ci.org](travis-ci.org]
 
 * Hook up your repo and add the following ENVIRONMENT variables:
 - AWS_ACCESS_KEY_ID - Your AWS Credentials
@@ -75,11 +75,11 @@ In `env.sh` make sure the environment variables match your service scenario.
 - ECS_SERVICE_NAME - Get it from your ECS Cluster
 - ECS_CLUSTER_NAME - Get it from your ECS Cluster
 
-### Step 11 & 12 Push some code and watch it build and deploy.
+### Step 10 & 11 - Push some code and watch it build and deploy.
 
 * Make a trivial change and watch travis build and Deploy
 
-### Step 13
+### Step 12 - Cleanup
 
 * ** IMPORTANT** Tear down your ECS cluster, by deleting the master stack
 
