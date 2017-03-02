@@ -62,7 +62,7 @@ In `env.sh` make sure the environment variables match your service scenario.
 * Inspect `.travis.yml` - understand what it and the reference shell scripts actually do
 * Execute `test-proj.sh`
 
-### Step 9 - Hook up your repo and configure [travis-ci.org](travis-ci.org]
+### Step 9 - Hook up your repo and configure [travis-ci.org](travis-ci.org)
 
 * Hook up your repo and add the following ENVIRONMENT variables:
 - AWS_ACCESS_KEY_ID - Your AWS Credentials
