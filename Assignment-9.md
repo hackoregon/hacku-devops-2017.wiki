@@ -64,10 +64,10 @@ In `env.sh` make sure the environment variables match your service scenario.
 
 ### Step 9 - Hook up your repo and configure [travis-ci.org](travis-ci.org)
 
-* Hook up your repo and add the following ENVIRONMENT variables:
-- AWS_ACCESS_KEY_ID - Your AWS Credentials
-- AWS_SECRET_ACCESS_KEY - Your AWS Credentials
-- CONFIG_BUCKET - Where we keep the db connections secrets.  Use **assign9-config**
+* Enable the assignment9 repo in Travis and add the following ENVIRONMENT variables:
+- AWS_ACCESS_KEY_ID - Your AWS Credentials (for accessing the ECS cluster)
+- AWS_SECRET_ACCESS_KEY - Your AWS Credentials (for accessing the ECS cluster)
+- CONFIG_BUCKET - Where we keep the db connection secrets.  Use **assign9-config**
 - DOCKER_REPO - Your docker repo
 - DOCKER_IMAGE - The service name image.  Use **homeless-service**
 - DOCKER_USERNAME - your username (not your email address) for docker.com
