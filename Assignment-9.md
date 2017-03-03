@@ -67,10 +67,10 @@ In `env.sh` make sure the environment variables match your service scenario.
 * Hook up your repo and add the following ENVIRONMENT variables:
 - AWS_ACCESS_KEY_ID - Your AWS Credentials
 - AWS_SECRET_ACCESS_KEY - Your AWS Credentials
-- CONFIG_BUCKET - Where we keep the db connections secrets.  Use **assign9-config/integration**
+- CONFIG_BUCKET - Where we keep the db connections secrets.  Use **assign9-config**
 - DOCKER_REPO - Your docker repo
 - DOCKER_IMAGE - The service name image.  Use **homeless-service**
-- DEPLOY_TARGET - What environment are we deploying to.  Use **INTEGRATION**
+- DEPLOY_TARGET - What environment are we deploying to.  Use **integration**
 - PROJ_SETTINGS_DIR - Where we keep the downloaded configuration secrets.  Use **homelessAPI**
 - ECS_SERVICE_NAME - Get it from your ECS Cluster
 - ECS_CLUSTER_NAME - Get it from your ECS Cluster
