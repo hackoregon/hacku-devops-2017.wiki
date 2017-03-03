@@ -70,7 +70,7 @@ In `env.sh` make sure the environment variables match your service scenario.
 - CONFIG_BUCKET - Where we keep the db connections secrets.  Use **assign9-config**
 - DOCKER_REPO - Your docker repo
 - DOCKER_IMAGE - The service name image.  Use **homeless-service**
-- DOCKER_USERNAME - your username (email address) for docker.com
+- DOCKER_USERNAME - your username (not your email address) for docker.com
 - DOCKER_PASSWORD - your password for docker.com
 - DEPLOY_TARGET - What environment are we deploying to.  Use **integration**
 - PROJ_SETTINGS_DIR - Where we keep the downloaded configuration secrets.  Use **homelessAPI**
