@@ -16,7 +16,12 @@
 - Elastic Container Service
 - Auto Scaling Groups
 
-## Step 0 - Bootstrap your ECS environment
+## Goals
+- Stand up a CloudFormation stack
+- Build a Docker container image via Travis
+- Deploy that container image to CloudFormation
+
+### Step 0 - Bootstrap your ECS environment
 
 * Pull the [repo](https://github.com/pdxdiver/ecs-refarch-cloudformation) in assignment 8 and follow the steps in [Assignment 8](https://github.com/hackoregon/hacku-devops-2017/wiki/Assignment-8)
  
@@ -67,6 +72,7 @@ In `env.sh` make sure the environment variables match your service scenario.
 * Enable the assignment9 repo in Travis and add the following ENVIRONMENT variables:
 - AWS_ACCESS_KEY_ID - Your AWS Credentials (for accessing the ECS cluster)
 - AWS_SECRET_ACCESS_KEY - Your AWS Credentials (for accessing the ECS cluster)
+- AWS_DEFAULT_REGION - where Travis will find your ECS cluster.  Use **us-west-2**
 - CONFIG_BUCKET - Where we keep the db connection secrets.  Use **assign9-config**
 - DOCKER_REPO - Your docker repo
 - DOCKER_IMAGE - The service name image.  Use **homeless-service**
@@ -77,9 +83,14 @@ In `env.sh` make sure the environment variables match your service scenario.
 - ECS_SERVICE_NAME - Get it from your ECS Cluster
 - ECS_CLUSTER_NAME - Get it from your ECS Cluster
 
-### Step 10 & 11 - Push some code and watch it build and deploy.
+### Step 10 - Push some code and watch it build and deploy
 
-* Make a trivial change and watch travis build and Deploy
+* Make a trivial change and watch Travis build and deploy
+
+### Step 11 - confirm your deployment went as planned
+
+* find your ALB URL and browse to see if the /homeless/ endpoint is responding
+* look in ECS Container Service > cluster > homeless-service > task - which container image is your cluster using for the homeless-service task?
 
 ### Step 12 - Cleanup
 
