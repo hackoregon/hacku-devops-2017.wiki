@@ -60,7 +60,7 @@ In `env.sh` make sure the environment variables match your service scenario.
 ### Step 8 - Test your docker project
 
 * Inspect `.travis.yml` - understand what it and the reference shell scripts actually do
-* Execute `test-proj.sh`
+* Execute `test-proj.sh` (??? we think Dan meant something else)
 
 ### Step 9 - Hook up your repo and configure [travis-ci.org](travis-ci.org)
 
@@ -70,6 +70,8 @@ In `env.sh` make sure the environment variables match your service scenario.
 - CONFIG_BUCKET - Where we keep the db connections secrets.  Use **assign9-config**
 - DOCKER_REPO - Your docker repo
 - DOCKER_IMAGE - The service name image.  Use **homeless-service**
+- DOCKER_USERNAME - your username (email address) for docker.com
+- DOCKER_PASSWORD - your password for docker.com
 - DEPLOY_TARGET - What environment are we deploying to.  Use **integration**
 - PROJ_SETTINGS_DIR - Where we keep the downloaded configuration secrets.  Use **homelessAPI**
 - ECS_SERVICE_NAME - Get it from your ECS Cluster
