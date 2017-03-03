@@ -44,7 +44,7 @@ In `env.sh` make sure the environment variables match your service scenario.
 ### Step 5 - Build your docker project
 
 * Inspect `build-proj.sh` - understand what it does
-* Execute `build-proj.sh
+* Execute `build-proj.sh`
  
 ### Step 6 - Start your docker project
 
