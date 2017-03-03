@@ -30,7 +30,7 @@ In `env.sh` make sure the environment variables match your service scenario.
 
 * DOCKER_REPO - Your Docker Repository (Change)
 * DOCKER_IMAGE - Your Docker Image (Keep it the same for this exercise)
-* DEPLOY_TARGET - Valid Values (LOCAL, INTEGRATION, PRODUCTION). Keep it the same
+* DEPLOY_TARGET - Valid Values (LOCAL, INTEGRATION, PRODUCTION). Leave it as LOCAL.
 
 ### Step 3 - Local configuration files 
 
