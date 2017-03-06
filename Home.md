@@ -7,11 +7,9 @@
 
 ## Instructor Bios and Contact Information
 
-### Merritt Lawrenson - merrittlawrenson@gmail.com, @merritt (slack), @flamingveggies (git)
-### Dan Carr - ddcarr@gmail.com, @pdxdiver (slack and git)
-Dan's Linkedin Profile - https://www.linkedin.com/in/ddcarr
+* Dan Carr - ddcarr@gmail.com, @pdxdiver (slack and git). [LinkedIn](https://www.linkedin.com/in/ddcarr)
 
-Merritt's Linkedin Profile - https://www.linkedin.com/in/merrittlawrenson
+* Merritt Lawrenson - merrittlawrenson@gmail.com, @merritt (slack), @flamingveggies (git) [LinkedIn](https://www.linkedin.com/in/merrittlawrenson)
 
 ## Prerequisites
 * Linux & Bash
