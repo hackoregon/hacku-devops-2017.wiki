@@ -8,5 +8,5 @@
 * [Assignment 6 - Containerize Django App - Health Check API](https://github.com/hackoregon/hacku-devops-2017/wiki/Assignment-6-DRF-Health--Endpoint)
 * [Assignment 7 - Put it all together - Push to ECS](https://github.com/hackoregon/hacku-devops-2017/wiki/Assignment-7-Deploy-to-ECS)
 * [Assignment 8 - Cloudformation on the Console](https://github.com/hackoregon/hacku-devops-2017/wiki/Assignment-8)
-* Assignment 9 - Final Project - Building the EC2 Container Service Cluster, Services CI/CD Pipeline
+* [Assignment 9 - Final Project - Building the EC2 Container Service Cluster, Services CI/CD Pipeline](https://github.com/hackoregon/hacku-devops-2017/wiki/Assignment-9)
 
