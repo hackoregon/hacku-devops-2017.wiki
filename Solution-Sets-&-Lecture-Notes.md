@@ -12,16 +12,3 @@
 * Assignment 10 - Ansible and Cloudformation
 * Assignment 11 - Ansible Fun - Part 1
 * Assignment 12 - Ansible Fun - Part 2
-
-# AWS Lecture Notes
-* Simple Storage Service (S3)
-* [Elastic Compute Service & Elastic Block Store (EC2 & EBS)] (https://github.com/hackoregon/hacku-devops-2017/wiki/EC2---Lecture-Notes)
-* Virtual Private Cloud (VPC)
-* Elastic Load Balancing (ELB)
-* Identity & Access Management (IAM)
-* EC2 Container Services (ECS)
-* SQS, SWF, SNS
-* DNS - Route 53
-* AWS Security Part 1
-* AWS Security Part 2
-* AWS Architecture Best Practices
