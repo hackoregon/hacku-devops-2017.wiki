@@ -24,6 +24,7 @@
 ### Step 0 - Bootstrap your ECS environment
 
 * Fork the [HackOregon AWS Infrastructure](https://github.com/hackoregon/hackoregon-aws-infrastructure) and follow the steps in the readme
+
 ### Step 1 - Fork the HackOregon Backend Services Pattern
 
 * https://github.com/hackoregon/backend-service-pattern
