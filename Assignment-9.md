@@ -28,11 +28,13 @@
 
 * https://github.com/hackoregon/backend-service-pattern
 
-### Step 2 - Read through the steps in the [Readme.md](https://github.com/hackoregon/backend-service-pattern/blob/master/README.md)
+### Step 2 - Read through the steps in the readme
+
+* [Readme.md](https://github.com/hackoregon/backend-service-pattern/blob/master/README.md)
 
 ### Step 3 - Make sure you've got a local configuration file 
 
-* Ensure you've got the  `project_config.py` file
+* Ensure you've got the `project_config.py` file
 
 ### Step 4 - Build your docker project
 
@@ -62,7 +64,6 @@
  AWS_ACCESS_KEY_ID      # The service deployer keyid for your service
  AWS_SECRET_ACCESS_KEY  # The service deployer secret key for your service
 ```
-
 **IMPORTANT:** Make sure that you don't store AWS or Docker repository credentials in your github repo or expose them in travis
 
 ### Step 10 - Push some code and watch it build and deploy
