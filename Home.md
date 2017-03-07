@@ -32,7 +32,7 @@ Students will gain direct, hands on experience inside the Hack Oregon DevOps tea
 ### Laptop
 * Multiple Cores: 2 - 4
 * Memory: 4GB min.  8GB recommended
-* OS (Linux, MacOS). **Note:** Windows is not supported for this course at this time although yu can give this Vagrant box a shot: https://github.com/hackoregon/vagrant-for-docker
+* OS (Linux, MacOS). **Note:** Windows is not supported for this course at this time although you can give this Vagrant box a shot: https://github.com/hackoregon/vagrant-for-docker
 * [AWS Free-Tier Account](https://aws.amazon.com/free/)
 
 Please install the following software prior to our first class:
