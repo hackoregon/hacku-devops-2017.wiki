@@ -31,7 +31,7 @@ You will need to build an ECS CloudFormation instance that will host the results
 * Update master.yaml with your S3 bucket name (line 82)
 * Create /integration folder in your S3 bucket and copy project_config.py there. Make sure project_config.py is private!
 * Open the AWS console. Go to Services > EC2 > Key Pairs (it's under Network & Security in the list on the left).
-* Click "Create Key Pair" and give it a name. It should download a .pem file.
+* Click "Create Key Pair" and give it a name. It should download a .pem file.  
 
 * Now, create your stack. Services > CloudFormation > Create Stack. Choose a template, upload a template to S3. Use your updated master.yaml. Click next.
 * On the next screen, give your stack a name. Under Parameters, enter the name of the keypair you created earlier under "Key Pair Name". Click next.
