@@ -24,7 +24,12 @@
 ### Step 0 - Bootstrap your ECS environment
 You will need to build an ECS CloudFormation instance that will host the results of Steps 1+.
 
-* Fork the [HackOregon AWS Infrastructure](https://github.com/hackoregon/hackoregon-aws-infrastructure) and follow the steps in [Assignment 8](https://github.com/hackoregon/hacku-devops-2017/wiki/Assignment-8)
+* Fork the [HackOregon AWS Infrastructure](https://github.com/hackoregon/hackoregon-aws-infrastructure) ~~and follow the steps in [Assignment 8](https://github.com/hackoregon/hacku-devops-2017/wiki/Assignment-8)~~
+* Update services/homeless-service/service.yaml with your own Docker Hub user/repo (line 62).
+* Copy service.yaml to your own S3 bucket and make sure service.yaml is set to public.
+* Update master.yaml with your own bucket location to service.yaml (line 76).
+* Update master.yaml with your S3 bucket name (line 82)
+* Create /integration folder in your S3 bucket and copy project_config.py there. Make sure project_config.py is private!
 
 ### Step 1 - Fork the HackOregon Backend Services Pattern
 
