@@ -30,6 +30,14 @@ You will need to build an ECS CloudFormation instance that will host the results
 * Update master.yaml with your own bucket location to service.yaml (line 76).
 * Update master.yaml with your S3 bucket name (line 82)
 * Create /integration folder in your S3 bucket and copy project_config.py there. Make sure project_config.py is private!
+* Open the AWS console. Go to Services > EC2 > Key Pairs (it's under Network & Security in the list on the left).
+* Click "Create Key Pair" and give it a name. It should download a .pem file.
+
+* Now, create your stack. Services > CloudFormation > Create Stack. Choose a template, upload a template to S3. Use your updated master.yaml. Click next.
+* On the next screen, give your stack a name. Under Parameters, enter the name of the keypair you created earlier under "Key Pair Name". Click next.
+* This screen doesn't need any input or changes. Click next.
+* Make sure you've checked the box labelled "I acknowledge that AWS CloudFormation might create IAM resources with custom names." Click create.
+* Switch the bottom half of the window to the Events tab to watch your stack get created and find any error messages.
 
 ### Step 1 - Fork the HackOregon Backend Services Pattern
 
