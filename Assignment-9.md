@@ -22,6 +22,7 @@
 - Deploy that container image to CloudFormation
 
 ### Step 0 - Bootstrap your ECS environment
+You will need to build an ECS CloudFormation instance that will host the results of Steps 1+.
 
 * Fork the [HackOregon AWS Infrastructure](https://github.com/hackoregon/hackoregon-aws-infrastructure) and follow the steps in [Assignment 8](https://github.com/hackoregon/hacku-devops-2017/wiki/Assignment-8)
 
