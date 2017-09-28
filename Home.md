@@ -59,6 +59,7 @@ Throughout the course reading material will be assigned to give a broader unders
 ### Meeting 2 - AWS & CI Intro
 * Simple Storage Servies (S3)
 * Assignment 2 - CI for Static Web Page
+* Add NAT Gateway to demo VPC
 
 ### Meeting 3 - AWS & Django Container - Part 1
 * Elastic Compute Services (ECS)
