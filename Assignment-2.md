@@ -42,8 +42,8 @@ node_js:
 install: npm install
 deploy:
   provider: s3
-  access_key_id: "${AWS_ACCESS_KEY}"
-  secret_access_key: "${AWS_SECRET_KEY}"
+  access_key_id: "${AWS_ACCESS_KEY_ID}"
+  secret_access_key: "${AWS_SECRET_ACCESS_KEY}"
   bucket: "<your bucket name>"
   region: us-west-2
 ```
