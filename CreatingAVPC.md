@@ -1,4 +1,4 @@
-#Creating a VPC#
+# Creating a VPC
 ## Prerequisites
 - Student has AWS account
 
@@ -27,21 +27,21 @@ In which we create a VPC to run our servers in.
 * Under "Choose Template" and "Upload a template to Amazon S3," click the "Browse..." button and select the json template from [EARLIER ASSIGNMENT] from your disk to load it. Click Next.
 * Give your stack a name, e.g. "VPCStack" and select three different availability zones in the three AvailabilityZoneX dropdown lists.
 * In the CIDR dropdown, enter "10.40.0.0/16"
-* In the three CIDRdmzA,B,C fields, enter "10.40.1.0/24, 10.40.2.0/24, and 10.40.3.0/24," respectively. These will be your publicly-accessible nets, will have public IP addresses, and will be addressable from the internet.
+* In the three CIDRdmzA,B,C fields, enter "10.40.1.0/24, 10.40.2.0/24, and 10.40.3.0/24," respectively. These will be your publicly-accessible nets, will have public IP addresses, and will be addressable from the internet. (If there is only one field, enter the first value in the list, i.e. "10.40.1.0/24")
 * In the three CIDRprivA,B,C fields, enter "10.40.10.0/24, 10.40.11.0/24, and 10.40.12.0/24," respectively. These will be your private nets, without public IPs, and addressable only from within their own net or from the public net.
-* In the keypair dropdown, select the name from the key pair you created in Step 1.
-* Enter a tag in the owner and vpc name fields. These names don't matter but help to identify or classify the VPC in other operations.
+* In the Key Pair dropdown, select the name from the key pair you created in Step 1. (If there is only one field, enter the first value in the list, i.e. "10.40.10.0/24")
+* Enter a tag in the Owner and VPC Name fields. These names don't matter but help to identify or classify the VPC in other operations.
 * Click Next through the option screens (defaults are fine) until you can click Create.  
 
 ### Step 3 - Create Server Instances
 * Under "Compute" click the EC2 link to open the EC2 instance UI.
 * Click "Create Instance" to begin setting up an EC2 instance.
-* Select "Amazon Linux AMI" as the server type. Click Next.
-* Under Name, select the name of the VPC you created in Step 2. Under Subnet, select one of the dmz- subnets. Leave all other options set to defaults. Click Next.
+* Select "Ubuntu Server (64)" as the server type. Click Next.
+* Under Name, enter a value to identify this instance, e.g. "public_server." In the VPC dropdown, select the name of the VPC you created in Step 2. Under Subnet, select one of the dmz- subnets. Verify that Public IP field is Enabled. Leave all other options set to defaults. Click Next.
 * When it asks you for the key pair to use, select the key pair name we created in Step 1. Click Next until you see Launch and then click that.
 * Back at the EC2 UI, click "Create Instance" to begin setting up the second (private) EC2 instance.
-* Select "Amazon Linux AMI" as the server type. Click Next.
-* Under Name, select the name of the VPC you created in Step 2. Under Subnet, select one of the private- subnets. Leave all other options set to defaults. Click Next.
+* Select "Ubuntu Server (64)" as the server type. Click Next.
+* Under Name, enter a value to identify this instance, e.g. "public_server." In the VPC dropdown, select the name of the VPC you created in Step 2. Under Subnet, select one of the "private-" subnets. Verify that Public IP field is **not** Enabled. Leave all other options set to defaults. Click Next.
 * When it asks you for the key pair to use, select the key pair name we created in Step 1. Click Next until you see Launch and then click that.
 
 You now have two EC2 instances running in your VPC, one publicly-addressable and one privately-addressable.
@@ -51,18 +51,22 @@ You now have two EC2 instances running in your VPC, one publicly-addressable and
 
 Type the following command to SSH in to your public EC2 instance:
 ```
-ssh -i ./<keyfile_name>.pem ec2-user@1.2.3.4
+ssh -i ./_<keyfile_name>_.pem ubuntu@_1.2.3.4_
 ```
-Replacing 1.2.3.4 with the public IP address of your public EC2 server. This can be found under the settings for yor EC2 instance. (Select the  instance and look for "IPv4 Public IP" under Description tab). If SSH asks you anything about server fingerprints select yes. You should now be logged in to a terminal session on your public EC2 instance. Type exit and hit return to close the session.
+...Replacing _1.2.3.4_ with the public IP address of your **public** EC2 server. This can be found under the settings for your EC2 instance. (Select the  instance and look for "IPv4 Public IP" under Description tab). If SSH asks you about saving server fingerprints select yes. You should now be logged in to a terminal session on your **public** EC2 instance. Type exit and hit return to close the session.
 
-* Back on your own machine, enter the following command to use SCP command to copy the key file up to your public EC2 instance. You will need it in one of the following step to gain SSH access to your private EC2 instance.
+* Back on your local machine, enter the following command to use SCP to copy the key file up to your **public** EC2 instance. You will need it in one of the following step to gain SSH access to your private EC2 instance.
 ```
-scp ./<keyfile_name>.pem ec2-user@1.2.3.4:~
+scp ./_<keyfile_name>_.pem -i ./_<keyfile_name>_.pem ubuntu@_1.2.3.4_:~
 ```
-* Re-enter the SSH command above to log back in to your public EC2 instance.
+* Re-enter the SSH command above to log back in to your **public** EC2 instance.
 * Type the following command to SSH from your public EC2 instance in to your private EC2 instance.
 ```
-ssh -i ./<keyfile_name>.pem ec2-user@5.6.7.8
+ssh -i ./_<keyfile_name>_.pem ubuntu@_5.6.7.8_
 ```
+...Replacing _5.6.7.8_ with the private IP address of your **private** EC2 server. This can be found under the settings for your EC2 instance. (Select the  instance and look for "IPv4 Private IP" under Description tab). If SSH asks you about saving server fingerprints select yes. You should now be logged in to a terminal session on your **private** EC2 instance. 
+
+Congratulations, you now have method to gain shell access to your secure private EC2 instance.
+
 ### Step 5 - Stop Servers
-* In the EC2 Instance UI, select both of your instances and click Stop from the conext-menu or Actions dropdown. This will shut them down without erasing them so that you do not incur any charges (however small) on your AWS account.
+* In the EC2 Instance UI, select both of your instances and click Stop from the context-menu or Actions dropdown. This will shut them down without erasing them so that you do not incur any charges (however small) on your AWS account.
