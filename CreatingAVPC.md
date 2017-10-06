@@ -37,11 +37,11 @@ In which we create a VPC to run our servers in.
 * Under "Compute" click the EC2 link to open the EC2 instance UI.
 * Click "Create Instance" to begin setting up an EC2 instance.
 * Select "Ubuntu Server (64)" as the server type. Click Next.
-* Under Name, enter a value to identify this instance, e.g. "public_server." In the VPC dropdown, select the name of the VPC you created in Step 2. Under Subnet, select one of the dmz- subnets. Verify that Public IP field is Enabled. Leave all other options set to defaults. Click Next.
+* Under Name, enter a value to identify this instance, e.g. "public_server." In the Network dropdown, select the name of the VPC you created in Step 2. Under Subnet, select one of the "dmz-" subnets. Verify that Auto-assign Public IP field is Enabled. Leave all other options set to defaults. Click Next.
 * When it asks you for the key pair to use, select the key pair name we created in Step 1. Click Next until you see Launch and then click that.
 * Back at the EC2 UI, click "Create Instance" to begin setting up the second (private) EC2 instance.
 * Select "Ubuntu Server (64)" as the server type. Click Next.
-* Under Name, enter a value to identify this instance, e.g. "public_server." In the VPC dropdown, select the name of the VPC you created in Step 2. Under Subnet, select one of the "private-" subnets. Verify that Public IP field is **not** Enabled. Leave all other options set to defaults. Click Next.
+* Under Name, enter a value to identify this instance, e.g. "public_server." In the Network dropdown, select the name of the VPC you created in Step 2. Under Subnet, select one of the "private-" subnets. Verify that Auto-assign Public IP field is **not** Enabled. Leave all other options set to defaults. Click Next.
 * When it asks you for the key pair to use, select the key pair name we created in Step 1. Click Next until you see Launch and then click that.
 
 You now have two EC2 instances running in your VPC, one publicly-addressable and one privately-addressable.
@@ -64,7 +64,7 @@ scp ./_<keyfile_name>_.pem -i ./_<keyfile_name>_.pem ubuntu@_1.2.3.4_:~
 ```
 ssh -i ./_<keyfile_name>_.pem ubuntu@_5.6.7.8_
 ```
-...Replacing _5.6.7.8_ with the private IP address of your **private** EC2 server. This can be found under the settings for your EC2 instance. (Select the  instance and look for "IPv4 Private IP" under Description tab). If SSH asks you about saving server fingerprints select yes. You should now be logged in to a terminal session on your **private** EC2 instance. 
+...Replacing _5.6.7.8_ with the private IP address of your **private** EC2 server. This can be found under the settings for your EC2 instance. (Select the  instance and look for "Private IPs" under Description tab). If SSH asks you about saving server fingerprints select yes. You should now be logged in to a terminal session on your **private** EC2 instance. 
 
 Congratulations, you now have method to gain shell access to your secure private EC2 instance.
 
