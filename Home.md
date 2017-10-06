@@ -1,15 +1,17 @@
-# DevOps Winter 2017 - Syllabus
+# DevOps Fall 2017 - Syllabus
 
 ## Course Information
 * Location: PNCA Building. 511 NW Broadway, Portland, OR 97209
-* Meeting Times: Tuesday + Thursday 6-9pm, starting January 10th
+* Meeting Times: Tuesday + Thursday 6-9pm, starting 26 September
 * Duration: 8 weeks
 
 ## Instructor Bios and Contact Information
 
-* Dan Carr - ddcarr@gmail.com, @pdxdiver (slack and git). [LinkedIn](https://www.linkedin.com/in/ddcarr)
+* Bill McGair - bill@mcgair.com, @Bill McGair/bmcgair (slack/git) [LinkedIn](https://www.linkedin.com)
 
-* Merritt Lawrenson - merrittlawrenson@gmail.com, @merritt (slack), @flamingveggies (git) [LinkedIn](https://www.linkedin.com/in/merrittlawrenson)
+* Nathan Miller - nmiller217@gmail.com, @nam20485 (slack/git). [LinkedIn](https://www.linkedin.com/in/namiller)
+
+* Slack channel: #devops
 
 ## Prerequisites
 * Linux & Bash
