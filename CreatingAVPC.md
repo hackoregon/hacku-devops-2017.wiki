@@ -51,18 +51,18 @@ You now have two EC2 instances running in your VPC, one publicly-addressable and
 
 Type the following command to SSH in to your public EC2 instance:
 ```
-ssh -i ./_<keyfile_name>_.pem ubuntu@_1.2.3.4_
+ssh -i ./<keyfile_name>.pem ubuntu@1.2.3.4
 ```
 ...Replacing _1.2.3.4_ with the public IP address of your **public** EC2 server. This can be found under the settings for your EC2 instance. (Select the  instance and look for "IPv4 Public IP" under Description tab). If SSH asks you about saving server fingerprints select yes. You should now be logged in to a terminal session on your **public** EC2 instance. Type exit and hit return to close the session.
 
 * Back on your local machine, enter the following command to use SCP to copy the key file up to your **public** EC2 instance. You will need it in one of the following step to gain SSH access to your private EC2 instance.
 ```
-scp ./_<keyfile_name>_.pem -i ./_<keyfile_name>_.pem ubuntu@_1.2.3.4_:~
+scp ./<keyfile_name>.pem -i ./<keyfile_name>.pem ubuntu@1.2.3.4:~
 ```
 * Re-enter the SSH command above to log back in to your **public** EC2 instance.
 * Type the following command to SSH from your public EC2 instance in to your private EC2 instance.
 ```
-ssh -i ./_<keyfile_name>_.pem ubuntu@_5.6.7.8_
+ssh -i ./<keyfile_name>.pem ubuntu@5.6.7.8
 ```
 ...Replacing _5.6.7.8_ with the private IP address of your **private** EC2 server. This can be found under the settings for your EC2 instance. (Select the  instance and look for "Private IPs" under Description tab). If SSH asks you about saving server fingerprints select yes. You should now be logged in to a terminal session on your **private** EC2 instance. 
 
