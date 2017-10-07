@@ -6,7 +6,7 @@
 ### Step 0: Check for Existing Key Pair
 You may already have an existing key pair for your linux user account. Check for the existence of a suitable pair by executing the following command in a terminal:
 ```
-ls -al ~/.ssh
+$ ls -al ~/.ssh
 ```
 The directory may contain a few files, but if a key pair already exists there will be two files named in the form of e.g. 'id_rsa' and 'id_rsa.pub'. _If these two files are present you may skip Step 1, otherwise proceed to create a new key pair._ 
 
@@ -15,7 +15,7 @@ __Take care to not overwrite any previously-existing key pair by generating a ne
 ### Step 1: Create A New Key Pair
 Meanwhile, back in your terminal, execute the following command to begin the key generation process:
 ```
-ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
+$ ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
 ```
 The first prompt will ask for a location to save the files, press ENTER to accept the default. The next prompts will ask for a passphrase, enter a password you would like to protect the key with. Pressing ENTER will successfully complete the key generation process. List the contents of the ~/.ssh directory and you should see two new files, 'id_rsa' and 'id_rsa.pub'.
 
@@ -23,15 +23,16 @@ The first prompt will ask for a location to save the files, press ENTER to accep
 
 Execute the following command to ensure that the ssh-agent is running on your system:
 ```
-eval "$(ssh-agent -s)"
+$ eval "$(ssh-agent -s)"
 ```
 You should see a short status message displaying the ssh-agent's pid:
 ```
+$ eval "$(ssh-agent -s)"
 Agent pid 59566
 ```
 Execute the following command to add your private key file to the ssh-agent's keyring:
 ```
-ssh-add ~/.ssh/id_rsa
+$ ssh-add ~/.ssh/id_rsa
 ```
 
 Your local system is now set up to gain access to other hosts that have your private key and can use it to validate your public key part.
@@ -45,12 +46,24 @@ $ xclip -sel clip < ~/.ssh/id_rsa.pub
 > If xclip is not available on your system, you can open the file '~/.ssh/id_rsa.pub' in a text editor or use the cat command in a terminal to view or copy its contents.
 
 ### Step 3: Add Key Contents to GitHub User Account Settings
-In a browser, navigate to [https://github.com](https://github.com) and open your user's Account Settings. Under SSH & Access Keys, paste the contents of your clipboard into the field, identify the entry with a friendly display name, and click Add Entry.
+In a browser, navigate to [https://github.com](https://github.com) and open your user account's Settings. Under SSH and GPG Keys, click Add SSH Key, enter a title, and paste the public key contents from your clipboard into the Key field. Click Add SSH Key to complete adding the key to your account.
 
 Your GitHub account is now set up properly to accept SSH connections from any host that can furnish the private part of your key and its passphrase.
 
+> A GPG key can also be added to your account, but it would serve a different purpose- to verify your identity when making commits to a repo.
+
 ### Step 4: Test SSH Access and Register Remote Host Fingerprint
-Back in your terminal, execute the following command to use SSH to attempt a connection to github using your git user:
+Back in your terminal, execute the following command to open a SSH connection to GitHub using your git user:
 ```
+$ ssh git@github.com
 ```
-You will 
+When prompted to save the remote host's fingerprint in the SSH system's known_hosts, press ENTER to do so. You will see a message from GitHub regarding successful authentication but SSH access not being allowed and the connection will be closed.
+```
+$ ssh git@github.com
+PTY allocation request failed on channel 0
+Hi nam20485! You've successfully authenticated, but GitHub does not provide shell access.
+Connection to github.com closed.
+```
+This is expected and means that you have successfully set up publickey authentication between your local system user account and GitHub. 
+
+_*Content condensed from: [https://help.github.com/articles/connecting-to-github-with-ssh/](https://help.github.com/articles/connecting-to-github-with-ssh/)_
