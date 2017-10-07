@@ -24,7 +24,7 @@ In which we create a VPC to run our servers in.
 
 * Under "Management Tools," click the CloudFormation link to open the CloudFormation UI.
 * In the CloudFormation UI, click the "Create Stack" button to begin creating a stack.
-* Under "Choose Template" and "Upload a template to Amazon S3," click the "Browse..." button and select the json template from [EARLIER ASSIGNMENT] from your disk to load it. Click Next.
+* Under "Choose Template" and "Upload a template to Amazon S3," click the "Browse..." button and select the json template from from your disk to load it. (This can be found in your local working copy of the 'hackoregon-devops-2017' Github repo that you cloned in earlier assignments, under the 'assign3' directory. Alternatively it can be copied from [here](https://github.com/hackoregon/hacku-devops-2017/blob/master/assign3/vpc_build-assign3.json) in to a file that you save on your disk) Once the template file has been loaded, click Next.
 * Give your stack a name, e.g. "VPCStack" and select three different availability zones in the three AvailabilityZoneX dropdown lists.
 * In the CIDR dropdown, enter "10.40.0.0/16"
 * In the three CIDRdmzA,B,C fields, enter "10.40.1.0/24, 10.40.2.0/24, and 10.40.3.0/24," respectively. These will be your publicly-accessible nets, will have public IP addresses, and will be addressable from the internet. (If there is only one field, enter the first value in the list, i.e. "10.40.1.0/24")
