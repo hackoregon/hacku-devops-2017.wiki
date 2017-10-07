@@ -15,6 +15,8 @@ Typical Developer workflow
     git commit
     git push
 
+RabbitVCS
+
 Branching    
     feature branches
 
