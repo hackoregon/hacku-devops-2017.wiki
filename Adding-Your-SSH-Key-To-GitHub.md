@@ -1,4 +1,5 @@
 # Adding Your SSH Key to GitHub
+In which a key pair is generated and added to your GitHub user account to allow SSH and git access.
 
 ## Prerequisites
 * GitHub account
