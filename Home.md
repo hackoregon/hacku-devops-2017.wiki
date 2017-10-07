@@ -8,10 +8,9 @@
 ## Instructor Bios and Contact Information
 
 * Bill McGair - bill@mcgair.com, Bill McGair/bmcgair (slack/git) [LinkedIn](https://www.linkedin.com)
-
 * Nathan Miller - nmiller217@gmail.com, nam20485 (slack/git). [LinkedIn](https://www.linkedin.com/in/namiller)
-
 * Slack channel: #devops
+
 
 ## Prerequisites
 * Linux & Bash
