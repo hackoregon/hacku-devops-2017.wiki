@@ -9,6 +9,7 @@
 
 * Bill McGair - bill@mcgair.com, Bill McGair/bmcgair (slack/git) [LinkedIn](https://www.linkedin.com)
 * Nathan Miller - nmiller217@gmail.com, nam20485 (slack/git). [LinkedIn](https://www.linkedin.com/in/namiller)
+* Daniel Carr - ddcarr@gmail.com, pdxdiver (slack/git). [LinkedIn](https://www.linkedin.com/in/pdxdiver)
 * Slack channel: #devops
 
 
